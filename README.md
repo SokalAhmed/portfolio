@@ -1,2 +1,5 @@
 # portfolio
-Portfolio of Nebir Akter Sokal aka Sokal Ahmed
+# Nebir Akter Sokal — Portfolio
+Medicine, tech notes and photography by Nebir Akter Sokal (Sokal Ahmed).
+
+Live site: https://sokalahmed.github.io/
